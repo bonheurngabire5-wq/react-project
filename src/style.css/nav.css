@@ -1,164 +1,972 @@
-.nav-container{
+/* ==========================================================================
+   1. NAVIGATION BAR LAYOUT
+   ========================================================================== */
+.nav-container {
     display: flex;
     justify-content: space-between;
-    margin-top: 30px;
-    
-    
-    
-    
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px 40px;
+    background-color: #ffffff;
 }         
 
-.nav li {
-  list-style: none;
-  text-decoration: none;
-  color: black;
-
-}
-a{
-    list-style: none;
-  text-decoration: none;
-  color: black;  
-}
-    
-
-.nav{
+.nav {
     display: flex;
-    gap: 20px;
+    gap: 25px;
     flex-direction: row;
-    margin-top: 40px;
-    transform: translateY(-25px);
-
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
 }
-.nav-icons{
+
+.nav li, .nav a {
+    list-style: none;
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.2s ease;
+}
+
+.nav-link {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: orange;
+}
+
+.nav-icons {
     display: flex;
     gap: 20px;
+    font-size: 24px;
+    color: #000000;
+    align-items: center;
+}
+
+.abt {
+    font-weight: bold;
+    font-size: 32px;
+    margin: 0;
+    text-transform: lowercase;
+    letter-spacing: -0.5px;
+}
+
+/* ==========================================================================
+   2. HERO SECTION LAYOUT
+   ========================================================================== */
+.hero-section {
     padding: 40px;
-     transform: translateY(-25px);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-    .abt {
-  font-weight: bold;
-  position: relative;
-  font-size: 40px;
-  top: -30px;
+.hero-text {
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
-   
 
-.nav-icons{
-    font-size: 30px;
+.hero-icon {
+    font-size: 35px;
+    color: white;
+    background-color: orange;
+    border-radius: 50%;
+    padding: 12px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
-.nav-link:hover{
-    color: orange
+
+.hero-p {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0;
 }
-.btn{
+
+.hero-text2, .hero-text3 {
+    font-size: 36px; 
+    font-weight: bold;
+    margin: 0;
+}
+
+.hero-btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 5px;
+}
+
+.btn {
     background-color: orange;
     color: white;
-    width: 90px;
-    height: 50px;
+    padding: 12px 28px;
     border-radius: 40px;
     cursor: pointer;
-    border:none ;
-    transform: translateY(-50px);
-    padding: 10px;
-
-
-    
+    border: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background-color 0.2s;
 }
-.btn:hover{
+
+.btn:hover {
     background-color: black;
     color: white;
 }
-.hero-icon{
-    font-size: 60px;
-    color: white;
-    background-color: orange;
 
-    border-radius: 45px;
-    width: 90px;
-    margin-top: 20px;
-
-}
-
-
-
-.hero-p{
-    font-size: 30px;
-    margin-top: 30PX;
-    margin-top: 30px;
-    font-weight: bold;
-    
-}
-.hero-text{
-    display: flex;
-    gap: 20px;
-    
-    
-}
-
-.hero-text2 {
-  font-size: 200%; 
-  transform: translateY(-40px);
-  margin-left: 10px;
-   font-weight: bold;
-}
-.hero-text3 {
-    font-size: 200%;
-    transform: translateY(-80px);
-    margin-left: 10px;
-        font-weight: bold;
-}
-.hero-btn{
-    display: flex;
-    gap: 10px;
-}
-.hero-btn{
-    display: flex;
-}
+/* Brand Banner Accents */
 .screenshot{
-    transform: translateY(-70px);
-}
-.arzona{
-    display: flex;
-    gap: 10px;
-    font-weight: bold;
-    border-radius: 30px;
-    font-size: 30px;
-}
-.bbbb{
-    font-weight: bold;
-    border-radius: 30px;
-    font-size: 30px;
+width: 85%;
+padding-left: 100px;
+
+
 }
 
+.arzona {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 40px 0;
+}
+
+.arzona img, .bbbb {
+    height: 305px;
+    width: 400px;
+    object-fit: contain;
+    border-radius: 0px;
+}
+
+/* Kitchen Title Row */
+.jay-z {
+    text-align: center;
+    margin: 50px 0 30px 0;
+}
+
+.jay-z .hero-p {
+    text-align: center;
+    font-size: 28px;
+}
+
+.rrr {
+    font-size: 20px;
+    color: orange;
+    margin-left: 4px;
+}
+
+/* ==========================================================================
+   3. PRODUCTS GRID BLOCK
+   ========================================================================== */
 .products {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
 }
 
-
-
 .product {
-    width: 220px;
-   
-    padding: 15px;
-    border-radius: 10px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
     text-align: center;
-    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease;
+}
+
+.product:hover{
+    
+    transform: translateY(-4px);
 }
 
 .product img {
     width: 100%;
-    height: 200px;
+    height: 220px;
     object-fit: cover;
-   
+    border-radius: 8px;
 }
-.hero-p{
+
+.product h3 {
+    font-size: 15px;
+    color: #2d3748;
+    margin: 12px 0 4px 0;
+    font-weight: 600;
+}
+
+.product p {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 8px 0;
+}
+
+.rating-1 {
+    font-size: 13px;
+    color: #e67e22;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+/* Shop All Central Dynamic Button */
+.buffalo {
+    display: block;
+    margin: 40px auto; 
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 36px;
+    background-color: #111111;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.buffalo:hover {
+    background-color: orange;
+}
+
+/* ==========================================================================
+   4. SIDE-BY-SIDE PROMO + LAST IMAGE WRAPPER
+   ========================================================================== */
+.promo-flex-container {
+    display: flex;
+    align-items: center;        /* Vertically align text and photo perfectly */
+    justify-content: space-between;
+    gap: 60px;                  /* Clean modern layout gap between elements */
+    max-width: 1200px;
+    margin: 80px auto;          /* Generous vertical breathing room */
+    padding:  40px;
+}
+
+/* Left side text properties */
+.promo-details {
+    flex: 1;                    /* Shares exactly 50% screen space */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    
+}
+
+.subtitle {
+    text-transform: lowercase;
+    font-size: 14px;
+    font-weight: 600;
+    color: #000000;
+    letter-spacing: 0.5px;
+}
+
+.main-title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+    color: #000000;
+}
+
+.description-text {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+    color: #4a5568;
+}
+
+/* Live Timer Grid Row layout rules */
+.countdown-container {
+    display: flex;
+    gap: 35px;
+    margin-top: 10px;
+}
+
+.countdown-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.countdown-item .number {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.countdown-item .label {
+    font-size: 13px;
+    color: #718096;
+    margin-top: 2px;
+}
+
+/* Right side Image Box rules */
+.promo-image-side {
+    flex: 1;  
+                      /* Shares exactly 50% screen space */
+}
+
+.promo-image-side img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;        
+    display: block;
+}
+.subtitle{
+font-size: 20px;
+}
+.nottorious{
+    margin-top: 50px;
+    margin-left: -150px;
+    font-size: 10px;
+font-weight: bold;
+border: 20px;
+padding: 15px 30px;
+border-radius: 30px;
+color: black;
+background-color: orange;
+color: #ffffff;
+
+}
+.nottorious:hover{
+
+    background-color: black;
+     
+    
+}
+.pronoun{
+    width: 40px;
+    height: 900px;
+    padding-left: 150px;
+    margin-top: -200npx; 
+
+}
+.dortmund{
     text-align: center;
+    margin-top: -250px;
 }
-.rrr{
-    font-size: 20px;
+.FurnitureData{
+      display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
 }
-.rating-1{
-    transform: translateY(-200px);
+.FurnitureData{
+     background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    transition: transform 0.2s ease;
+
+}
+
+
+.FurnitureData p{
+     font-size: 16px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 8px 0;
+}
+.FurnitureData img{
+     width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.FurnitureData h1{
+     font-size: 15px;
+    color: #2d3748;
+    margin: 12px 0 4px 0;
+    font-weight: 600PX;
+}
+/* Main 2-column Grid Container */
+.promo-grid-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Creates two equal columns side-by-side */
+  gap: 24px;                      /* Clean spacing between the two columns */
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;                 /* Centers the entire section on the screen */
+}
+
+/* Card Wrapper */
+.promo-card {
+  position: relative;             /* CRITICAL: Allows floating badges to position relative to this card */
+  border-radius: 16px;            /* Smooth rounded corners matching your screenshot */
+  overflow: hidden;               /* Ensures the image doesn't bleed past the rounded corners */
+}
+
+/* Core Image Styles */
+.promo-img {
+  width: 100%;
+  height: 550px;                  /* Give it a fixed height or use aspect-ratio */
+  object-fit: cover;              /* Prevents the image from stretching out of shape */
+  display: block;
+}
+
+/* Universal Floating Text Badge Base */
+.floating-badge {
+  position: absolute;
+  background-color: #ffffff;      /* Perfect solid white background */
+  padding: 16px 24px;
+  max-width: 80%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Soft, premium shadow effect */
+}
+
+/* Specific Placement: Top Left Badge */
+.badge-top-left {
+  top: 0;
+  left: 0;
+  border-bottom-right-radius: 16px; /* Curves the inner corner inside the picture frame */
+}
+
+/* Specific Placement: Bottom Left Badge */
+.badge-bottom-left {
+  bottom: 0;
+  left: 0;
+  border-top-right-radius: 16px;   /* Curves the upper inner corner inside the picture frame */
+}
+
+/* Typography Styles */
+.badge-subtitle {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #888888;                 /* Muted gray label color */
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.badge-title {
+  font-size: 20px;
+  color: #111111;                 /* Sleek off-black title text */
+  margin: 0;
+  font-weight: 100px;
+}
+
+/* Responsive Fix: Stack them vertically on mobile screens */
+@media (max-width: 100px) {
+  .promo-grid-section {
+    grid-template-columns: 1fr;   /* Drops to a single full-width column layout */
+    padding: 20px;
+  }
+  
+}
+.yirdiz {
+  /* Layout Alignment (Matches .promo-grid-section) */
+  max-width: 1200px;
+                  /* Centers the entire row on your desktop monitor */
+  padding: 40px;                  /* Match the exact padding of your upper sections */
+  
+  /* Inner Item Layout */
+  display: flex;                  /* Puts the 4 benefit cards side-by-side */
+  justify-content: space-between; /* Spreads out the elements evenly across the width */
+  align-items: center;            /* Vertically centers icons and text boxes together */
+  gap: 54px;                      /* Clean spacing gap between each card block */
+}
+
+/* Base styles for the individual benefit boxes inside yirdiz */
+.yirdiz > div {
+  display: flex;                  /* Forces icon-box and text-box to sit side-by-side */
+  align-items: center;
+  gap: 24px;                      /* Space between the icon and its adjacent text */
+}
+
+/* Ensure headings and text within the items don't have broken line gaps */
+.yirdiz .text-box h3,
+.yirdiz .text-box p {
+  margin: 0;
+}
+
+/* Optional Responsive Breakpoint for Mobile layout screens */
+@media (max-width: 992px) {
+  .yirdiz {
+    display: grid;
+    
+    grid-template-columns: 1fr 1fr; /* Drops to a clean 2x2 layout matrix on small screens */
+    padding: 20px;
+  }
+}
+/* The main parent container turns into a row */
+.toronto {
+  display: flex;
+  align-items: center; /* Centers the icon vertically with the text block */
+  gap: 15px;  
+  transform: translateX(70px);
+          /* Adds space between the icon box and the text box */
+}
+
+/* Style the icon box if you want a custom size or alignment */
+.icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: solid;
+  border-radius: 50%;
+  padding: 5px;
+
+  
+}
+
+/* Optional: Make the icon lines stand out nicely */
+.icon-box svg {
+  font-size: 25px; 
+  color: #111111;
+}
+
+/* The text wrapper layout */
+.text-box {
+  display: flex;
+  flex-direction: column; /* Forces h3 and p to stack on top of each other */
+  gap: 4px;               /* Adds a small, neat gap between heading and description */
+}
+
+/* Reset default browser margins so they don't break your grid spacing */
+.text-box h3, 
+.text-box p {
+font-size: 12px;
+  margin: 0;
+
+}
+.pop{
+    display: flex;
+  align-items: center; /* Centers the icon vertically with the text block */
+  gap: 15px;
+  margin-right: 30px; 
+  padding-left: 100px;
+  
+
+}
+.ice{
+     display: flex;
+  align-items: center; /* Centers the icon vertically with the text block */
+  transform: translateX(200px);
+  padding-right: 100px;
+  gap: 15px;
+
+}
+/* --- Global Master Container --- */
+.instagram-section-wrapper {
+  display: flex;
+  align-items: center;        /* Centers text vertically relative to the grid */
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;         /* Uniform alignment padding */
+  gap: 40px;                  /* Clean split space between text column and grid column */
+}
+
+/* --- Left Side Typography & Button Styling --- */
+.instagram-text-side {
+  flex: 0 0 35%;              /* Takes up roughly 35% width */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.insta-heading {
+  font-size: 32px;
+  font-weight: 600;
+  color: #111111;
+  margin: 0;
+}
+
+.insta-paragraph {
+  font-size: 15px;
+  color: #666666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.insta-btn {
+  background-color: transparent;
+  color: #111111;
+  border: 1px solid #cccccc;
+  padding: 10px 24px;
+  font-size: 14px;
+  border-radius: 20px;        /* Rounded pill profile matching screenshot */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+}
+
+.insta-btn:hover {
+  background-color: orange;
+  color: #ffffff;
+  border-color: #111111;
+}
+
+/* --- Right Side Asymmetric Grid Styling --- */
+.instagram-grid-side {
+  flex: 0 0 60%;              /* Takes up roughly 60% width */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  grid-auto-rows: 150px;      /* Set uniform row steps for clean scaling */
+  gap: 12px;                  /* Tight image gaps */
+}
+
+.insta-card {
+  position: relative;
+  border-radius: 12px;        /* Clean card curvature */
+  overflow: hidden;
+}
+
+.insta-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- Pinterest-style Track Placements --- */
+.tall-card-left {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+
+.wide-card-top {
+  grid-column: 2 / span 2;
+  grid-row: 1;
+}
+
+.tall-card-right {
+  grid-column: 4;
+  grid-row: 1 / span 2;
+}
+
+.standard-card-bl {
+  grid-column: 1;
+  grid-row: 3;
+}
+
+.tall-card-center {
+  grid-column: 2 / span 2;
+  grid-row: 2 / span 2;
+}
+
+.standard-card-br {
+  grid-column: 4;
+  grid-row: 3;
+}
+
+/* --- Floating Orange Instagram Badges --- */
+.insta-badge {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: #fca922;  /* Match the vibrant orange brand accent */
+  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+/* --- Mobile Responsive Rules --- */
+@media (max-width: 992px) {
+  .instagram-section-wrapper {
+    flex-direction: column;   /* Stack text above layout rows on small viewports */
+    align-items: center;
+    padding: 40px 20px;
+  }
+  
+  .instagram-text-side {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .instagram-grid-side {
+    width: 100%;
+    grid-auto-rows: 180px;
+  }
+}
+/* Container block wrapper background styling if placed inside a dark footer */
+.newsletter-wrapper {
+  padding: 20px;
+}
+
+/* The actual compound text element input pill box layer */
+.email-input-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #1e1e1e;     /* Sleek off-black background color */
+  border-radius: 12px;           /* Rounded corner framework tracking screen capture */
+  padding: 8px 12px;             /* Padding around input text and the action button */
+  max-width: 450px;              /* Controls how wide your input field box stretches */
+  width: 100%;
+}
+
+/* Pure text entry area styles */
+.email-field {
+  background: transparent;       /* Essential: lets the parent container color show through */
+  border: none;                  /* Disables standard square input framing borders */
+  outline: none;                 /* Clears native browser focus border glow paths */
+  color: #ffffff;                /* Sets clean white typing text colour */
+  font-size: 16px;
+  padding: 10px;
+  width: 80%;                    /* Allocates maximum horizontal space for text string entry */
+}
+
+/* Custom Placeholder Font Color Adjustment rules */
+.email-field::placeholder {
+  color: #888888;                /* Premium muted gray placeholder look */
+  opacity: 1;                    /* Fixes default opacity variations on Firefox installations */
+}
+
+/* Rounded Accent Call To Action element trigger button */
+.email-submit-btn {
+  background-color: #fca922;     /* Match the vibrant signature orange brand highlight */
+  border: none;
+  color: #ffffff;
+  width: 44px;                   /* Perfect round aspect proportions mapping geometry */
+  height: 44px;
+  border-radius: 50%;            /* Forces standard element corners into a true circle shape */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Micro-interaction feedback adjustments */
+.email-submit-btn:hover {
+  background-color: #e0921b;     /* Slightly deeper golden shade target feedback */
+  transform: scale(1.05);        /* Micro-scale click prompt animation effect */
+}
+
+.email-submit-btn .arrow-icon {
+  font-size: 18px;
+  font-weight: bold;
+}
+/* Base container style */
+.alan {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  padding: 60px 80px 30px 80px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* 4-column layout control */
+.sub-alan {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 0.8fr 1.2fr;
+  gap: 40px;
+  padding-bottom: 60px;
+}
+
+/* Headings within columns */
+.footer-col h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+/* Paragraph copy */
+.footer-col p {
+  color: #aaaaaa;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 280px;
+}
+
+/* Unordered lists */
+.footer-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-nav li {
+  margin-bottom: 14px;
+}
+
+.footer-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.footer-nav a:hover {
+  color: #ff9900;
+}
+
+/* Highlights the orange active/hovered state shown in the image */
+
+
+/* Social Icon Row Block */
+.prison-break {
+  display: flex;
+  gap: 12px;
+}
+
+.social-circle {
+  border: 1px solid #333333;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.social-circle:hover {
+  background-color: #ffffff;
+  color: #121212;
+  border-color: #ffffff;
+}
+
+/* Newsletter Container Styling */
+.newsletter-wrapper {
+  display: flex;
+  align-items: center;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 6px 6px 6px 16px;
+  max-width: 320px;
+  border: 1px solid #262626;
+}
+
+.email-field {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 14px;
+  width: 100%;
+}
+
+.email-field::placeholder {
+  color: #555555;
+}
+
+.email-submit-btn {
+  background-color: #f59e0b; /* Bright Gold/Orange arrow button */
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #121212;
+  transition: transform 0.2s;
+}
+
+.email-submit-btn:hover {
+  transform: scale(1.05);
+  background-color: #d97706;
+}
+
+.arrow-icon {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Bottom Bar Separation Layout */
+.footer-bottom-bar {
+  border-top: 1px solid #222222;
+  padding-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.footer-copyright {
+  font-size: 13px;
+  color: #888888;
+}
+
+.footer-selectors {
+  display: flex;
+  gap: 12px;
+}
+
+/* Selector Dropdown Pills */
+.pill-button {
+  background: transparent;
+  border: 1px solid #2a2a2a;
+  border-radius: 20px;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.pill-button:hover {
+  border-color: #555555;
+}
+
+.pill-icon {
+  color: #888888;
+}
+
+.chevron-icon {
+  font-size: 10px;
+  color: #888888;
+}
+
+/* Responsive Fluid Layout Rules for Smaller Viewports */
+@media (max-width: 1024px) {
+  .sub-alan {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 640px) {
+  .alan {
+    padding: 40px 24px;
+  }
+  .sub-alan {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .footer-selectors {
+    width: 100%;
+  }
+  .pill-button {
+    flex: 1;
+    justify-content: space-between;
+  }
 }
